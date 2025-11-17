@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Entrevista - Candidato a Caixa | Casa Goianita</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Importação de Fontes conforme Guia de Estilo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+    
+    <style>
+        /* 1.1. Paleta de Cores (Tokens) e Tipografia (Tokens) */
+        :root {
+            --primary-bg: #06192a;
+            --card-bg: #0A243D;
+            --accent-color: #00e800;
+            --text-primary: #ffffff;
+            --text-muted: #cccccc;
+            --text-subtle: #a0a0a0;
+            --border-color: rgba(255, 255, 255, 0.1);
+            --accent-glow: 0 0 8px rgba(0, 232, 0, 0.7);
+            --font-primary: 'Poppins', sans-serif;
+            --font-secondary: 'Merriweather', serif;
+
+            /* 1.3. Espaçamento (Tokens) */
+            --space-md: 2rem;
+            --space-lg: 4rem;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            background-color: var(--primary-bg);
+            color: var(--text-primary);
+            /* 2.2. Textura de Fundo */
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+            background-attachment: fixed;
+        }
+
+        /* 4.1. Card Padrão (.card) */
+        .card {
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            background-color: var(--card-bg);
+            padding: var(--space-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 4.2. Card de Orientação (Variação com borda esquerda verde) */
+        .card-guidance {
+            border-left: 3px solid var(--accent-color);
+            background-color: #0A243D;
+            padding: 1.5rem;
+            border-radius: 8px;
+            color: var(--text-muted);
+        }
+
+        .text-accent {
+            color: var(--accent-color);
+            text-shadow: var(--accent-glow);
+        }
+
+        /* 5. Animações de Entrada (.fade-in) */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            opacity: 0; /* Inicialmente invisível */
+            animation: none; /* Controlado pelo JS */
+        }
+
+        .visible {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen">
+    <!-- 3. Estrutura e Layout: Cabeçalho Fixo -->
+    <header class="py-4 px-8 fixed top-0 left-0 right-0 z-50 bg-primary-bg/80 backdrop-blur-sm shadow-xl">
+        <div class="container mx-auto flex justify-between items-center">
+            <img
+                src="https://raw.githubusercontent.com/Clebito2/layout/main/Logo%20live%20oficial-36.png"
+                alt="Logo Live Consultoria" class="h-10 md:h-12" loading="lazy">
+            <div class="text-right">
+                <p class="font-semibold text-sm md:text-base">Guia de Entrevista</p>
+                <p class="text-gray-400 text-xs md:text-sm">Vaga: Caixa | Casa Goianita</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-24 md:pt-32">
+        <section class="py-12 md:py-16">
+            <div class="container mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h1 class="text-3xl md:text-5xl font-bold leading-tight">
+                        Banco de Perguntas: Candidato a <span class="text-accent">Caixa</span>
+                    </h1>
+                    <p class="mt-4 text-lg text-text-subtle max-w-3xl mx-auto">
+                        Avaliação por Competências (Técnica STAR) para o processo de reestruturação da Casa Goianita.
+                    </p>
+                </div>
+
+                <!-- Card de Orientação Geral -->
+                <div class="max-w-4xl mx-auto mb-10 card-guidance fade-in">
+                    <p class="font-bold text-lg text-accent mb-2">Instrução para o Recrutador:</p>
+                    <p class="text-sm">
+                        Use a Técnica STAR (Situação, Tarefa, Ação, Resultado) para as perguntas comportamentais. Peça sempre um **exemplo real** para prever o desempenho do candidato no contexto de novos sistemas e processos manuais atuais.
+                    </p>
+                </div>
+
+                <!-- Bloco 1 -->
+                <div id="bloco-1" class="mb-10 fade-in">
+                    <h2 class="text-2xl font-bold text-accent mb-4">Bloco 1: Apresentação e Motivação <span class="text-text-subtle font-normal">(5-10 min)</span></h2>
+                    <div class="card space-y-6">
+                        <div class="question">
+                            <h3 class="font-semibold text-xl mb-1">1. Fale-me um pouco sobre você, focado na sua trajetória profissional.</h3>
+                            <p class="text-sm text-text-subtle italic">Observar: Clareza, objetividade e relevância da experiência para a função de caixa.</p>
+                        </div>
+                        <div class="question">
+                            <h3 class="font-semibold text-xl mb-1">2. O que te atraiu nesta vaga de Caixa na Casa Goianita?</h3>
+                            <p class="text-sm text-text-subtle italic">Observar: Motivação e conhecimento sobre o legado (71 anos) e o momento de reestruturação da empresa.</p>
+                        </div>
+                        <div class="question">
+                            <h3 class="font-semibold text-xl mb-1">3. Descreva seu dia a dia de trabalho no seu último emprego como caixa ou em uma função similar. Quais eram suas principais responsabilidades?</h3>
+                            <p class="text-sm text-text-subtle italic">Observar: Familiaridade com tarefas essenciais, como fechamento, controle de dinheiro, Pix e cartões.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloco 2 -->
+                <div id="bloco-2" class="mb-10 fade-in">
+                    <h2 class="text-2xl font-bold text-accent mb-4">Bloco 2: Competências Comportamentais (STAR) <span class="text-text-subtle font-normal">(20-25 min)</span></h2>
+                    <div class="card space-y-8">
+                        <!-- A. Precisão e Atenção aos Detalhes -->
+                        <div class="sub-block border-b border-gray-700 pb-6">
+                            <h3 class="text-xl font-bold text-gray-300 mb-4">A. Precisão e Atenção aos Detalhes (Controle)</h3>
+                            <div class="question space-y-4">
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">4. Conte-me sobre um erro que você cometeu no fechamento de caixa ou na conciliação de valores e o que aprendeu com ele.</h4>
+                                    <p class="text-sm text-text-subtle italic">Objetivo: Avalia autocrítica e aprendizado. Conciliação de cartões é um **ponto crítico** (manual) na CG.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">5. Descreva uma situação em que você identificou uma discrepância (falta ou sobra) nos valores do caixa (dinheiro ou Pix). Quais foram suas ações imediatas para resolver ou reportar a situação, e qual foi o resultado?</h4>
+                                    <p class="text-sm text-text-subtle italic">Objetivo: Avalia Ética e Integridade. Essencial dada a função crítica de controle do dinheiro em espécie (Cofre).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- B. Lidar com Pressão e Conflitos -->
+                        <div class="sub-block border-b border-gray-700 pb-6">
+                            <h3 class="text-xl font-bold text-gray-300 mb-4">B. Lidar com Pressão e Conflitos</h3>
+                            <div class="question space-y-4">
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">6. Fale sobre um momento em que você teve que trabalhar sob grande pressão no caixa, como em um dia de pico de vendas. Como você manteve a calma e a produtividade?</h4>
+                                    <p class="text-sm text-text-subtle italic">Objetivo: Avalia a capacidade de manter o desempenho sob estresse.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">7. Descreva a situação mais difícil que você já teve que lidar com um cliente irritado ou que estava reclamando veementemente. Qual foi sua Ação e o Resultado?</h4>
+                                    <p class="text-sm text-text-subtle italic">Objetivo: Avalia a Resiliência e Inteligência Emocional no ponto de contato final, crucial na **fase de reconquista de confiança** pós-RJ.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- C. Proatividade e Adaptação -->
+                        <div class="sub-block">
+                            <h3 class="text-xl font-bold text-gray-300 mb-4">C. Proatividade e Adaptação</h3>
+                            <div class="question space-y-4">
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">8. A Casa Goianita está em um momento de mudança de sistema e processos. Descreva uma ocasião em que você teve que aprender algo novo (um novo software ou procedimento de trabalho) rapidamente.</h4>
+                                    <p class="text-sm text-text-subtle italic">Objetivo: Avalia a capacidade de adaptação e aprendizado rápido, crítica dada a prioridade máxima da **troca do sistema (ERP)**.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">9. O que você costumava fazer em dias de baixo movimento na loja, especialmente quando não havia clientes no caixa ou na sua área imediata?</h4>
+                                    <p class="text-sm text-text-subtle italic">Objetivo: Avalia a Proatividade. Respostas ideais envolvem organização do balcão ou estudo de produtos (O caixa é um **Ponto Quente** de venda por impulso).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloco 3 -->
+                <div id="bloco-3" class="mb-10 fade-in">
+                    <h2 class="text-2xl font-bold text-accent mb-4">Bloco 3: Situacional e Processual <span class="text-text-subtle font-normal">(10-15 min)</span></h2>
+                    <div class="card space-y-6">
+                        <div class="question">
+                            <h3 class="font-semibold text-xl mb-1">10. Em sua experiência anterior, como era o procedimento de fechamento de caixa? Você o fazia sozinho ou em dupla? Você era responsável pela emissão de relatórios de fechamento?</h3>
+                            <p class="text-sm text-text-subtle italic">Contexto: Checar familiaridade com o **relatório de fechamento diário** (que é o documento-base físico usado na CG).</p>
+                        </div>
+                        <div class="question">
+                            <h3 class="font-semibold text-xl mb-1">11. Descreva como você organizaria seu trabalho em um dia movimentado para garantir que o produto fosse conferido, embalado e entregue ao cliente de forma eficiente após o pagamento.</h3>
+                            <p class="text-sm text-text-subtle italic">Contexto: Aborda o gargalo operacional do **handoff** (vendedor direciona cliente ao caixa, e depois vai embalar o produto).</p>
+                        </div>
+                        <div class="question">
+                            <h3 class="font-semibold text-xl mb-1">12. A função de caixa exige grande atenção à segurança e integridade. Como você garante que todas as transações (dinheiro, cartão, Pix) e a privacidade dos clientes são tratadas com a máxima ética e cuidado?</h3>
+                            <p class="text-sm text-text-subtle italic">Contexto: Reforça a importância da Ética e da **rastreabilidade** (uso do código genérico "888" e pagamentos "fora do caixa" são falhas atuais).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloco 4 -->
+                <div id="bloco-4" class="mb-10 fade-in">
+                    <h2 class="text-2xl font-bold text-accent mb-4">Bloco 4: Fechamento <span class="text-text-subtle font-normal">(5 min)</span></h2>
+                    <div class="card space-y-6">
+                        <div class="question">
+                            <h3 class="font-semibold text-xl mb-1">13. Com base no que conversamos, você tem alguma pergunta para mim sobre a vaga, a equipe ou a empresa?</h3>
+                            <p class="text-sm text-text-subtle italic">Observar: Engajamento e curiosidade sobre treinamento, metas ou a implementação do novo sistema.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- 3. Estrutura e Layout: Rodapé -->
+    <footer class="bg-black py-8 md:py-12">
+        <div class="container mx-auto px-8 text-center text-text-subtle">
+            <img
+                src="https://raw.githubusercontent.com/Clebito2/layout/main/Logo%20live%20oficial-34.png"
+                alt="Logo Live Consultoria" class="h-24 mx-auto mb-4" loading="lazy">
+            <p class="font-semibold text-white text-lg">Casa Goianita - Reestruturação</p>
+            <p class="text-sm mt-2">Guia de Entrevista | Uso Interno e Confidencial</p>
+        </div>
+    </footer>
+
+    <!-- 5. Animações e Performance: Intersection Observer -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in').forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
